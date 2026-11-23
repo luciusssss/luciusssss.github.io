@@ -53,10 +53,9 @@
     </button>
 
         <header class="profile-section">
-            <button id="portrait-toggle" class="portrait-wrapper" type="button"
-                title="切换头像" aria-label="切换头像">
+            <div class="portrait-wrapper">
                 <img src="./files/portrait-2026.jpg" alt="Chen Zhang" class="portrait">
-            </button>
+            </div>
             <div class="bio-wrapper">
                 <h1>Chen Zhang 张晨</h1>
                 <div class="role-tag">Project Researcher @ <a
@@ -521,15 +520,6 @@ themeToggle.addEventListener('click', () => {
         sunIcon.style.display = 'block';
         moonIcon.style.display = 'none';
     }
-});
-
-const portraitToggle = document.getElementById('portrait-toggle');
-const portrait = portraitToggle.querySelector('.portrait');
-portraitToggle.addEventListener('click', () => {
-    const is2026 = portrait.src.endsWith('/portrait-2026.jpg');
-    portrait.src = is2026
-        ? './files/portrait-2025.jpg'
-        : './files/portrait-2026.jpg';
 });
     </script>
 
