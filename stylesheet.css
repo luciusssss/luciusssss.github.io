@@ -103,6 +103,11 @@ a:hover {
 
 .portrait-wrapper {
   flex: 0 0 170px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  border-radius: 2px;
 }
 
 .portrait {
